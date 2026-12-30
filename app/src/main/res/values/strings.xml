@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">MCI Portfolio</string>
+    <string name="brand_mci">MCI</string>
+    <string name="brand_subtitle">CREATING COMPANY</string>
+    <string name="availability_badge">Available for Freelance &amp; Studio Roles • Palakkad, Kerala</string>
+    <string name="hero_title_primary">Afsal — Graphic\nDesigner</string>
+    <string name="hero_title_brand">MCI</string>
+    <string name="hero_subtitle">Crafting high-impact visuals manually with Adobe Photoshop &amp; Illustrator. 3 years of experience turning ideas into striking designs. Based in Palakkad.</string>
+    <string name="cta_view_portfolio">View Portfolio</string>
+    <string name="cta_download_cv">Download CV / Contact</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_work">Work</string>
+    <string name="nav_services">Services</string>
+    <string name="nav_cv">CV</string>
+    <string name="nav_contact">Contact</string>
+    <string name="cd_open_menu">Open navigation menu</string>
+    <string name="cd_close_sheet">Close</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_copy">Copy to clipboard</string>
+    <string name="cd_favorite_add">Save to shortlist</string>
+    <string name="cd_favorite_remove">Remove from shortlist</string>
+    <string name="cd_share_cv">Share CV PDF</string>
+    <string name="btn_print_save_cv">Print / Save CV as PDF</string>
+    <string name="btn_share_cv">Share PDF</string>
+    <string name="btn_whatsapp">Chat on WhatsApp</string>
+    <string name="btn_email_afsal">Email Afsal</string>
+    <string name="btn_open_contact_form">Send Project Message</string>
+    <string name="btn_send_inquiry_whatsapp">Send Message on WhatsApp</string>
+    <string name="btn_send_inquiry_email">Send Message via Email</string>
+    <string name="footer_copyright">© 2026 MCI — Creating Company. All rights reserved.</string>
+    <string name="footer_tagline">Designed for Afsal • 100% Manual Graphic Design (Ps &amp; Ai)</string>
+</resources>

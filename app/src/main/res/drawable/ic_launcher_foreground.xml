@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bold M -->
+    <path
+        android:fillColor="#FFF6F6F9"
+        android:pathData="M24,38 L31,38 L36.5,51.5 L42,38 L49,38 L49,66 L43.2,66 L43.2,49.2 L38.2,61 L34.8,61 L29.8,49.2 L29.8,66 L24,66 Z" />
+    <!-- Bold C -->
+    <path
+        android:fillColor="#FFF6F6F9"
+        android:pathData="M71.5,45.8 C69.8,43.5 67.3,42.3 64.2,42.3 C59.3,42.3 56.2,46.0 56.2,52.0 C56.2,58.0 59.3,61.7 64.2,61.7 C67.4,61.7 70.0,60.3 71.7,57.8 L76.2,61.2 C73.5,64.8 69.2,66.6 64.0,66.6 C55.6,66.6 50.0,60.9 50.0,52.0 C50.0,43.1 55.6,37.4 64.0,37.4 C69.1,37.4 73.3,39.2 76.0,42.6 Z" />
+    <!-- Bold I -->
+    <path
+        android:fillColor="#FFF6F6F9"
+        android:pathData="M78,38 L84,38 L84,66 L78,66 Z" />
+    <!-- Electric violet precision rule -->
+    <path
+        android:fillColor="#FFC084FC"
+        android:pathData="M24,71 L84,71 L84,75 L24,75 Z" />
+</vector>

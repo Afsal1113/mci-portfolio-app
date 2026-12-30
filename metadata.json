@@ -1,0 +1,6 @@
+{
+  "name": "MCI Portfolio",
+  "description": "Graphic design portfolio for Afsal (MCI — Creating Company) showcasing 20 handcrafted projects, design services, printable PDF CV, and direct WhatsApp & email contact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
